@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<VEF.Buildings.HiddenDesignatorsDef>
+		<defName>FernyMutliFloorsProgVerticality_HiddenDesignators</defName>
+		<hiddenDesignators>			
+			<li>MF_BrickStairsMUpA</li>
+			<li>MF_BrickStairsMDownA</li>
+			<li>MF_HandrailStairsMUpA</li>
+			<li>MF_HandrailStairsMDownA</li>
+			<li>MF_HandrailStairsSUpA</li>
+			<li>MF_HandrailStairsSDownA</li>
+		</hiddenDesignators>						
+	</VEF.Buildings.HiddenDesignatorsDef>
+</Defs>

@@ -50,21 +50,4 @@
                     </value>
                 </Operation>
 
-                <Operation Class="PatchOperationConditional">
-                    <success>Always</success>
-                    <xpath>/Defs/MainButtonDef[defName="MF_FloorSettingButton"]/iconPath</xpath>
-                    <nomatch Class="PatchOperationAdd">
-                        <xpath>/Defs/MainButtonDef[defName="MF_FloorSettingButton"]</xpath>
-                        <value>
-                            <iconPath>UI/Buttons/MainButtons/Floors</iconPath>
-                        </value>
-                    </nomatch>
-                    <match Class="PatchOperationReplace">
-                        <xpath>/Defs/MainButtonDef[defName="MF_FloorSettingButton"]/iconPath</xpath>
-                        <value>
-                            <iconPath>UI/Buttons/MainButtons/Floors</iconPath>
-                        </value>
-                    </match>
-                </Operation>
-
 </Patch>
